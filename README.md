@@ -1,5 +1,6 @@
 # Real-Time Bridge Monitoring and Fault Prediction Dashboard for ProRail
 
+[![Power BI Dashboard](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=white)](https://app.powerbi.com/groups/me/reports/c61c8866-6d1e-403b-b3d9-83fb42c75373/3a4a4219f74ed1ec0207?experience=power-bi)
 
 ## Overview
 This project focuses on using real bridge data to improve reliability and maintenance. The goal was to combine **bridge sensor data**, **bridge fault logs**, **weather data** and **train delay data** to understand how bridges work, find patterns behind faults, and build a **Power BI dashboard** that helps bridge operaters make better decisions.
